@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Mock Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IELTS Mock Exam</h1>
+        </header>
+        
+        <main>
+            <div id="welcome-screen">
+                <h2>Welcome to IELTS Mock Exam</h2>
+                <p>Test your English skills with this mock exam.</p>
+                <button id="start-btn">Start Exam</button>
+            </div>
+            
+            <div id="exam-screen" class="hidden">
+                <div id="timer">Time remaining: <span id="time">10:00</span></div>
+                <div id="question-container"></div>
+                <button id="submit-btn" class="hidden">Submit Exam</button>
+            </div>
+            
+            <div id="results-screen" class="hidden">
+                <h2>Exam Results</h2>
+                <div id="results-container"></div>
+                <button id="restart-btn">Take Exam Again</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
